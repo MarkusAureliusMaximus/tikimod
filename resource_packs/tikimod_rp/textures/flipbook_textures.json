@@ -1,0 +1,9 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/tiki_torch_flame",
+    "atlas_tile": "tiki_torch_flame",
+    "ticks_per_frame": 3,
+    "frames": [0, 1, 2, 3, 4, 5, 4, 3, 2, 1],
+    "blend_frames": false
+  }
+]

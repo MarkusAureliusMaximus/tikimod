@@ -1,0 +1,43 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:block": {
+    "description": {
+      "identifier": "tikimod:tiki_torch",
+      "menu_category": {
+        "category": "construction",
+        "group": "itemGroup.name.torch"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.tikimod:tiki_torch.name",
+      "minecraft:light_emission": 14,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:map_color": "#E8A838",
+      "minecraft:geometry": {
+        "identifier": "geometry.tiki_torch"
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "tiki_torch",
+          "render_method": "alpha_test",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [-1.5, 0, -1.5],
+        "size": [3, 12, 3]
+      },
+      "minecraft:selection_box": {
+        "origin": [-2, 0, -2],
+        "size": [4, 16, 4]
+      },
+      "minecraft:light_dampening": 0
+    }
+  }
+}

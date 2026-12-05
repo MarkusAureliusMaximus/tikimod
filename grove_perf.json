@@ -1,0 +1,309 @@
+[
+  {
+    "round": 1,
+    "kind": "baseline",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 83,
+    "meet_pct": 100,
+    "agents_zero_bed": [
+      10,
+      11
+    ],
+    "notes": "baseline before layout/path fixes"
+  },
+  {
+    "round": 2,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "notes": "verifier independent: verify 20/20; sim after build_capital n_beds default 12 + south row i=10,11 at (24,49)(26,49); all 12 agents claimed beds"
+  },
+  {
+    "round": 3,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "notes": "R2-of-20 after addBedClusterWaypoints + bootstrap slice 28; sim NS wp to size-4 and bed_z=size-6 strip; metrics unchanged 100/100/100"
+  },
+  {
+    "round": 4,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [
+      "keep_w",
+      "keep_e"
+    ],
+    "keep_isolated": true,
+    "cabin_isolated": false,
+    "n_beds": 30,
+    "notes": "R3-of-20: sim now plants keep/cabin/live pads; keep_w/keep_e isolated 2/30; cabin connected; 12 agents still claim south-row so bed_pct 100"
+  },
+  {
+    "round": 5,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 30,
+    "notes": "R4-of-20: verify 20/20 exit 0; sim graph+A* work/bed/meet 100/100/100; isolated beds 0/30 none; keep connected; cabin connected; no leftover 0-bed agent"
+  },
+  {
+    "round": 6,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 30,
+    "notes": "R5-of-20: verify 20/20 exit 0; sim graph+A* work/bed/meet 100/100/100; isolated beds 0/30 none; keep connected; cabin connected; no leftover 0-bed agent; layKeepAlleyPath called from ensureTownCirculation and placeCapitalTown"
+  },
+  {
+    "round": 7,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 30,
+    "claimed_keep_w": [
+      0
+    ],
+    "claimed_keep_e": [
+      1
+    ],
+    "claimed_cabin": [
+      2
+    ],
+    "keep_bed_hits": {
+      "0": 90,
+      "1": 87
+    },
+    "notes": "R6-of-20: claim() reserves keep_w/keep_e/cabin first; agent 0 keep_w (43,11) bed=90; agent 1 keep_e (49,11) bed=87; agent 2 cabin (4,6) bed=84; agents 3-11 south row; all 12 have beds; isolated 0/30"
+  },
+  {
+    "round": 8,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 30,
+    "claimed_keep_w": [
+      0
+    ],
+    "claimed_keep_e": [
+      1
+    ],
+    "claimed_cabin": [
+      2
+    ],
+    "keep_bed_hits": {
+      "0": 90,
+      "1": 87
+    },
+    "notes": "R7-of-20: claimPOIsForEntity farthest-from-plaza on disk; scanBeds early-out still >=16; sim keep w=[0] e=[1] bed=90/87; work/bed/meet 100; isolated 0/30; zero_bed []"
+  },
+  {
+    "round": 9,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 30,
+    "claimed_keep_w": [
+      0
+    ],
+    "claimed_keep_e": [
+      1
+    ],
+    "claimed_cabin": [
+      2
+    ],
+    "keep_bed_hits": {
+      "0": 90,
+      "1": 87
+    },
+    "notes": "R8-of-20 wrap sample: extras still outside scan r=33 not landed; sim keep w=[0] e=[1] bed=90/87; work/bed/meet 100; isolated 0/30; zero_bed []"
+  },
+  {
+    "round": 10,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 30,
+    "claimed_keep_w": [
+      0
+    ],
+    "claimed_keep_e": [
+      1
+    ],
+    "claimed_cabin": [
+      2
+    ],
+    "keep_bed_hits": {
+      "0": 90,
+      "1": 87
+    },
+    "notes": "R9-of-20 after worldgen land: CAPITAL_AHEAD [520,640] OUTPOST_AHEAD [240,320]; verify 20/20 exit 0; sim keep w=[0] e=[1] bed=90/87; work/bed/meet 100; isolated 0/30; zero_bed []"
+  },
+  {
+    "round": 11,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "verify_cooled_until": 11,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 34,
+    "claimed_keep_w": [
+      0
+    ],
+    "claimed_keep_e": [
+      1
+    ],
+    "claimed_cabin": [
+      2
+    ],
+    "keep_bed_hits": {
+      "0": 90,
+      "1": 87
+    },
+    "notes": "R11-of-20: verify_npc_jobs uncooled R11, 20/20; sim inner-gate extras (31,53)(15,53)(53,15)(53,31) n_beds 34 isolated 0/34; keep w=[0] e=[1] bed=90/87; work/bed/meet 100; zero_bed []"
+  },
+  {
+    "round": 12,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 34,
+    "claimed_keep_w": [
+      0
+    ],
+    "claimed_keep_e": [
+      1
+    ],
+    "claimed_cabin": [
+      2
+    ],
+    "keep_bed_hits": {
+      "0": 90,
+      "1": 87
+    },
+    "notes": "R12-of-20: verify_npc_jobs 20/20 exit 0; sim cool-lift graph+A* work/bed/meet 100/100/100; n_beds 34 isolated 0/34; keep w=[0] e=[1] bed=90/87 cabin=[2]; zero_bed []"
+  },
+  {
+    "round": 13,
+    "kind": "independent",
+    "steps": 400,
+    "agents": 12,
+    "verify_npc_jobs_exit": 0,
+    "verify_pass": true,
+    "work_pct": 100,
+    "bed_pct": 100,
+    "meet_pct": 100,
+    "agents_zero_bed": [],
+    "isolated_beds": [],
+    "keep_isolated": false,
+    "cabin_isolated": false,
+    "n_beds": 34,
+    "claimed_keep_w": [
+      0
+    ],
+    "claimed_keep_e": [
+      1
+    ],
+    "claimed_cabin": [
+      2
+    ],
+    "keep_bed_hits": {
+      "0": 90,
+      "1": 87
+    },
+    "notes": "R13-of-20 time-series: verify_npc_jobs 20/20 exit 0; sim graph+A* work/bed/meet 100/100/100; n_beds 34 isolated 0/34; keep w=[0] e=[1] bed=90/87 cabin=[2]; zero_bed []; farm/mine hypot mismatch (live outside-wall vs sim 55-grid stand-in) is not a 0-bed fail"
+  }
+]

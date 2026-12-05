@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tikimod:grove_idol"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      " G ",
+      " L ",
+      " L "
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:gold_nugget"
+      },
+      "L": {
+        "item": "minecraft:jungle_log"
+      }
+    },
+    "result": {
+      "item": "tikimod:grove_idol",
+      "count": 1
+    }
+  }
+}

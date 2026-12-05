@@ -1,0 +1,1790 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "tikimod:path_marker",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "as_mine": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_mine"
+          ]
+        }
+      },
+      "as_lumber": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_lumber"
+          ]
+        }
+      },
+      "as_farm": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_farm"
+          ]
+        }
+      },
+      "as_build": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_build"
+          ]
+        }
+      },
+      "as_store": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_store"
+          ]
+        }
+      },
+      "as_scout": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_scout"
+          ]
+        }
+      },
+      "as_defend": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_defend"
+          ]
+        }
+      },
+      "as_plaza": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_plaza"
+          ]
+        }
+      },
+      "as_personal": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_personal"
+          ]
+        }
+      },
+      "as_slot_0": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_0"
+          ]
+        }
+      },
+      "as_slot_1": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_1"
+          ]
+        }
+      },
+      "as_slot_2": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_2"
+          ]
+        }
+      },
+      "as_slot_3": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_3"
+          ]
+        }
+      },
+      "as_slot_4": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_4"
+          ]
+        }
+      },
+      "as_slot_5": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_5"
+          ]
+        }
+      },
+      "as_slot_6": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_6"
+          ]
+        }
+      },
+      "as_slot_7": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_7"
+          ]
+        }
+      },
+      "as_slot_8": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_8"
+          ]
+        }
+      },
+      "as_slot_9": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_9"
+          ]
+        }
+      },
+      "as_slot_10": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_10"
+          ]
+        }
+      },
+      "as_slot_11": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_11"
+          ]
+        }
+      },
+      "as_slot_12": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_12"
+          ]
+        }
+      },
+      "as_slot_13": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_13"
+          ]
+        }
+      },
+      "as_slot_14": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_14"
+          ]
+        }
+      },
+      "as_slot_15": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_15"
+          ]
+        }
+      },
+      "as_slot_16": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_16"
+          ]
+        }
+      },
+      "as_slot_17": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_17"
+          ]
+        }
+      },
+      "as_slot_18": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_18"
+          ]
+        }
+      },
+      "as_slot_19": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_19"
+          ]
+        }
+      },
+      "as_slot_20": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_20"
+          ]
+        }
+      },
+      "as_slot_21": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_21"
+          ]
+        }
+      },
+      "as_slot_22": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_22"
+          ]
+        }
+      },
+      "as_slot_23": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_23"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "inanimate",
+          "path_marker"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.05,
+        "height": 0.05
+      },
+      "minecraft:damage_sensor": {
+        "triggers": {
+          "deals_damage": "no"
+        }
+      },
+      "minecraft:cannot_be_attacked": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:health": {
+        "value": 99999,
+        "max": 99999
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:breathable": {
+        "breathes_water": true,
+        "breathes_air": true,
+        "total_supply": 15,
+        "suffocate_time": 0
+      },
+      "minecraft:nameable": {
+        "always_show": false,
+        "allow_name_tag_renaming": false
+      },
+      "minecraft:scale": {
+        "value": 0.01
+      },
+      "minecraft:movement": {
+        "value": 0
+      },
+      "minecraft:navigation.generic": {
+        "is_amphibious": true,
+        "can_path_over_water": true,
+        "can_swim": true,
+        "can_walk": false,
+        "can_breach": false,
+        "can_jump": false
+      },
+      "minecraft:persistent": {}
+    },
+    "events": {
+      "tikimod:as_mine": {
+        "add": {
+          "component_groups": [
+            "as_mine"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_lumber": {
+        "add": {
+          "component_groups": [
+            "as_lumber"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_farm": {
+        "add": {
+          "component_groups": [
+            "as_farm"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_build": {
+        "add": {
+          "component_groups": [
+            "as_build"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_store": {
+        "add": {
+          "component_groups": [
+            "as_store"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_scout": {
+        "add": {
+          "component_groups": [
+            "as_scout"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_defend": {
+        "add": {
+          "component_groups": [
+            "as_defend"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_plaza": {
+        "add": {
+          "component_groups": [
+            "as_plaza"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_personal": {
+        "add": {
+          "component_groups": [
+            "as_personal"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_0": {
+        "add": {
+          "component_groups": [
+            "as_slot_0"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_1": {
+        "add": {
+          "component_groups": [
+            "as_slot_1"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_2": {
+        "add": {
+          "component_groups": [
+            "as_slot_2"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_3": {
+        "add": {
+          "component_groups": [
+            "as_slot_3"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_4": {
+        "add": {
+          "component_groups": [
+            "as_slot_4"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_5": {
+        "add": {
+          "component_groups": [
+            "as_slot_5"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_6": {
+        "add": {
+          "component_groups": [
+            "as_slot_6"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_7": {
+        "add": {
+          "component_groups": [
+            "as_slot_7"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_8": {
+        "add": {
+          "component_groups": [
+            "as_slot_8"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_9": {
+        "add": {
+          "component_groups": [
+            "as_slot_9"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_10": {
+        "add": {
+          "component_groups": [
+            "as_slot_10"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_11": {
+        "add": {
+          "component_groups": [
+            "as_slot_11"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_12": {
+        "add": {
+          "component_groups": [
+            "as_slot_12"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_13": {
+        "add": {
+          "component_groups": [
+            "as_slot_13"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_14": {
+        "add": {
+          "component_groups": [
+            "as_slot_14"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_15": {
+        "add": {
+          "component_groups": [
+            "as_slot_15"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_16": {
+        "add": {
+          "component_groups": [
+            "as_slot_16"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_17": {
+        "add": {
+          "component_groups": [
+            "as_slot_17"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_18": {
+        "add": {
+          "component_groups": [
+            "as_slot_18"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_19": {
+        "add": {
+          "component_groups": [
+            "as_slot_19"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_20": {
+        "add": {
+          "component_groups": [
+            "as_slot_20"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_21",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_21": {
+        "add": {
+          "component_groups": [
+            "as_slot_21"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_22",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_22": {
+        "add": {
+          "component_groups": [
+            "as_slot_22"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_23"
+          ]
+        }
+      },
+      "tikimod:as_slot_23": {
+        "add": {
+          "component_groups": [
+            "as_slot_23"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_mine",
+            "as_lumber",
+            "as_farm",
+            "as_build",
+            "as_store",
+            "as_scout",
+            "as_defend",
+            "as_plaza",
+            "as_personal",
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9",
+            "as_slot_10",
+            "as_slot_11",
+            "as_slot_12",
+            "as_slot_13",
+            "as_slot_14",
+            "as_slot_15",
+            "as_slot_16",
+            "as_slot_17",
+            "as_slot_18",
+            "as_slot_19",
+            "as_slot_20",
+            "as_slot_21",
+            "as_slot_22"
+          ]
+        }
+      }
+    }
+  }
+}

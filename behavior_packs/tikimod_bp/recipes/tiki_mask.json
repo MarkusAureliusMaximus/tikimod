@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tikimod:tiki_mask"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "LLL",
+      "LVL",
+      "LLL"
+    ],
+    "key": {
+      "L": {
+        "item": "minecraft:jungle_planks"
+      },
+      "V": {
+        "item": "minecraft:vine"
+      }
+    },
+    "result": {
+      "item": "tikimod:tiki_mask",
+      "count": 1
+    }
+  }
+}

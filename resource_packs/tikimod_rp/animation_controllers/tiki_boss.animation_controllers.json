@@ -1,0 +1,46 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.tiki_boss.move": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "blend_transition": 0.2,
+          "animations": ["idle", "look_at_target"],
+          "transitions": [
+            { "walk": "query.modified_move_speed > 0.04 && query.property('tikimod:act') != 2" },
+            { "attack": "query.property('tikimod:act') == 2 || query.property('tikimod:act') == 1" },
+            { "rest": "query.property('tikimod:act') == 4" }
+          ]
+        },
+        "walk": {
+          "blend_transition": 0.15,
+          "animations": ["walk", "look_at_target"],
+          "transitions": [
+            { "idle": "query.modified_move_speed < 0.04 && query.property('tikimod:act') == 0" },
+            { "attack": "query.property('tikimod:act') == 2 || query.property('tikimod:act') == 1" },
+            { "rest": "query.property('tikimod:act') == 4" }
+          ]
+        },
+        "attack": {
+          "blend_transition": 0.12,
+          "animations": ["attack", "look_at_target"],
+          "transitions": [
+            { "idle": "query.property('tikimod:act') == 0 && query.modified_move_speed < 0.04" },
+            { "walk": "query.property('tikimod:act') == 0 && query.modified_move_speed > 0.04" },
+            { "rest": "query.property('tikimod:act') == 4" }
+          ]
+        },
+        "rest": {
+          "blend_transition": 0.25,
+          "animations": ["rest"],
+          "transitions": [
+            { "idle": "query.property('tikimod:act') != 4 && query.modified_move_speed < 0.04" },
+            { "walk": "query.property('tikimod:act') != 4 && query.modified_move_speed > 0.04" },
+            { "attack": "query.property('tikimod:act') == 1 || query.property('tikimod:act') == 2" }
+          ]
+        }
+      }
+    }
+  }
+}

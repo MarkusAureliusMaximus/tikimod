@@ -1,0 +1,13 @@
+{
+  "format_version": [1, 1, 0],
+  "tikimod:tiki_torch": {
+    "textures": "tiki_torch",
+    "sound": "wood",
+    "carried_textures": "tiki_torch"
+  },
+  "tikimod:tiki_wood": {
+    "textures": "tiki_wood",
+    "sound": "wood",
+    "carried_textures": "tiki_wood"
+  }
+}

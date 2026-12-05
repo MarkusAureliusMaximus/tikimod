@@ -1,0 +1,294 @@
+{
+	"meta": {
+		"format_version": "4.10",
+		"model_format": "bedrock",
+		"box_uv": true
+	},
+	"name": "Tiki Villager",
+	"model_identifier": "geometry.tiki_body",
+	"visible_box": [
+		2.0,
+		1.25,
+		0.6
+	],
+	"variable_placeholders": "",
+	"variable_placeholder_buttons": [],
+	"bedrock_animation_mode": "entity",
+	"resolution": {
+		"width": 64,
+		"height": 64
+	},
+	"elements": [
+		{
+			"name": "body",
+			"from": [
+				-3.5,
+				0,
+				-2.5
+			],
+			"to": [
+				3.5,
+				10,
+				2.5
+			],
+			"autouv": 0,
+			"color": 3,
+			"origin": [
+				0,
+				5,
+				0
+			],
+			"uv_offset": [
+				16,
+				16
+			],
+			"uuid": "bdf29657-4bbe-419d-a9b7-b97e8ab45cd8"
+		},
+		{
+			"name": "head",
+			"from": [
+				-4,
+				10,
+				-4
+			],
+			"to": [
+				4,
+				16,
+				4
+			],
+			"autouv": 0,
+			"color": 4,
+			"origin": [
+				0,
+				10,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "1649f364-c744-45cb-8956-31dcc5e08209"
+		},
+		{
+			"name": "leftArm",
+			"from": [
+				3.5,
+				4,
+				-1.5
+			],
+			"to": [
+				6.0,
+				9,
+				1.5
+			],
+			"autouv": 0,
+			"color": 7,
+			"origin": [
+				4,
+				8.5,
+				0
+			],
+			"uv_offset": [
+				40,
+				16
+			],
+			"uuid": "11246eef-1879-4ecd-8496-4531c2c155cd"
+		},
+		{
+			"name": "rightArm",
+			"from": [
+				-6,
+				4,
+				-1.5
+			],
+			"to": [
+				-3.5,
+				9,
+				1.5
+			],
+			"autouv": 0,
+			"color": 0,
+			"origin": [
+				-4,
+				8.5,
+				0
+			],
+			"uv_offset": [
+				40,
+				32
+			],
+			"uuid": "87132ff2-0d06-4888-9edd-302a5cfb7168"
+		},
+		{
+			"name": "leftLeg",
+			"from": [
+				0.5,
+				0,
+				-1
+			],
+			"to": [
+				1.5,
+				0.1,
+				1
+			],
+			"autouv": 0,
+			"color": 3,
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "05b7cb7c-3398-4b4d-81db-4d1e874b6398"
+		},
+		{
+			"name": "rightLeg",
+			"from": [
+				-1.5,
+				0,
+				-1
+			],
+			"to": [
+				-0.5,
+				0.1,
+				1
+			],
+			"autouv": 0,
+			"color": 5,
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "2714949c-0164-4aff-84a3-8f1a1643568c"
+		}
+	],
+	"outliner": [
+		{
+			"name": "root",
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uuid": "54f4c07a-bd63-4bef-b93d-234eb0984c76",
+			"export": true,
+			"children": [
+				{
+					"name": "body",
+					"origin": [
+						0,
+						5,
+						0
+					],
+					"uuid": "831c2f69-fd4a-42e7-9bf6-bf731e5ff773",
+					"export": true,
+					"children": [
+						"bdf29657-4bbe-419d-a9b7-b97e8ab45cd8",
+						{
+							"name": "head",
+							"origin": [
+								0,
+								10,
+								0
+							],
+							"uuid": "bb5e578f-79a6-4c0d-94c1-ab3d5db0f2d9",
+							"export": true,
+							"children": [
+								"1649f364-c744-45cb-8956-31dcc5e08209"
+							]
+						},
+						{
+							"name": "leftArm",
+							"origin": [
+								4,
+								8.5,
+								0
+							],
+							"uuid": "560f9bff-ed7f-487d-8378-66053eda091a",
+							"export": true,
+							"children": [
+								"11246eef-1879-4ecd-8496-4531c2c155cd"
+							]
+						},
+						{
+							"name": "rightArm",
+							"origin": [
+								-4,
+								8.5,
+								0
+							],
+							"uuid": "872bc68d-6d07-499b-8baf-0b7f973fe108",
+							"export": true,
+							"children": [
+								"87132ff2-0d06-4888-9edd-302a5cfb7168"
+							]
+						}
+					]
+				},
+				{
+					"name": "leftLeg",
+					"origin": [
+						0,
+						0,
+						0
+					],
+					"uuid": "928351eb-65b7-4276-a35d-e70610a96d5f",
+					"export": true,
+					"children": [
+						"05b7cb7c-3398-4b4d-81db-4d1e874b6398"
+					]
+				},
+				{
+					"name": "rightLeg",
+					"origin": [
+						0,
+						0,
+						0
+					],
+					"uuid": "5244903a-bbf4-4920-a666-601dac67d042",
+					"export": true,
+					"children": [
+						"2714949c-0164-4aff-84a3-8f1a1643568c"
+					]
+				}
+			]
+		}
+	],
+	"textures": [
+		{
+			"path": "./resource_packs/tikimod_rp/textures/entity/tiki_villager.png",
+			"name": "tiki_villager.png",
+			"folder": "",
+			"namespace": "",
+			"id": "0",
+			"group": "",
+			"width": 64,
+			"height": 64,
+			"uv_width": 64,
+			"uv_height": 64,
+			"particle": true,
+			"use_as_default": true,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"visible": true,
+			"internal": false,
+			"saved": true,
+			"uuid": "56ec548d-7707-4e04-83c1-f48aeb5af14e",
+			"relative_path": "./resource_packs/tikimod_rp/textures/entity/tiki_villager.png"
+		}
+	]
+}

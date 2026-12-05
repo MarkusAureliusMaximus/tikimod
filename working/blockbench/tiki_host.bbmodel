@@ -1,0 +1,294 @@
+{
+	"meta": {
+		"format_version": "4.10",
+		"model_format": "bedrock",
+		"box_uv": true
+	},
+	"name": "Tiki Host",
+	"model_identifier": "geometry.tiki_body",
+	"visible_box": [
+		2.0,
+		1.25,
+		0.6
+	],
+	"variable_placeholders": "",
+	"variable_placeholder_buttons": [],
+	"bedrock_animation_mode": "entity",
+	"resolution": {
+		"width": 64,
+		"height": 64
+	},
+	"elements": [
+		{
+			"name": "body",
+			"from": [
+				-3.5,
+				0,
+				-2.5
+			],
+			"to": [
+				3.5,
+				10,
+				2.5
+			],
+			"autouv": 0,
+			"color": 3,
+			"origin": [
+				0,
+				5,
+				0
+			],
+			"uv_offset": [
+				16,
+				16
+			],
+			"uuid": "5ae7b8c1-6433-4fd2-a07e-562d9b3115a5"
+		},
+		{
+			"name": "head",
+			"from": [
+				-4,
+				10,
+				-4
+			],
+			"to": [
+				4,
+				16,
+				4
+			],
+			"autouv": 0,
+			"color": 4,
+			"origin": [
+				0,
+				10,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "c86c1ff9-d7da-4a1d-83bb-c3b3352d0a5d"
+		},
+		{
+			"name": "leftArm",
+			"from": [
+				3.5,
+				4,
+				-1.5
+			],
+			"to": [
+				6.0,
+				9,
+				1.5
+			],
+			"autouv": 0,
+			"color": 7,
+			"origin": [
+				4,
+				8.5,
+				0
+			],
+			"uv_offset": [
+				40,
+				16
+			],
+			"uuid": "a57e19a6-ee18-42b6-ba42-5c908d5f6a55"
+		},
+		{
+			"name": "rightArm",
+			"from": [
+				-6,
+				4,
+				-1.5
+			],
+			"to": [
+				-3.5,
+				9,
+				1.5
+			],
+			"autouv": 0,
+			"color": 0,
+			"origin": [
+				-4,
+				8.5,
+				0
+			],
+			"uv_offset": [
+				40,
+				32
+			],
+			"uuid": "f3155a68-7e86-40ed-9eee-70324e00d723"
+		},
+		{
+			"name": "leftLeg",
+			"from": [
+				0.5,
+				0,
+				-1
+			],
+			"to": [
+				1.5,
+				0.1,
+				1
+			],
+			"autouv": 0,
+			"color": 3,
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "219379d4-323d-45d6-8e64-8fa51883c0be"
+		},
+		{
+			"name": "rightLeg",
+			"from": [
+				-1.5,
+				0,
+				-1
+			],
+			"to": [
+				-0.5,
+				0.1,
+				1
+			],
+			"autouv": 0,
+			"color": 5,
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "92834716-1a1c-4036-840d-c6624056b7b0"
+		}
+	],
+	"outliner": [
+		{
+			"name": "root",
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uuid": "352048ef-36fb-4503-bcfa-43cf083332bb",
+			"export": true,
+			"children": [
+				{
+					"name": "body",
+					"origin": [
+						0,
+						5,
+						0
+					],
+					"uuid": "e5bd2389-d07d-4011-9fd8-de8bd24159f9",
+					"export": true,
+					"children": [
+						"5ae7b8c1-6433-4fd2-a07e-562d9b3115a5",
+						{
+							"name": "head",
+							"origin": [
+								0,
+								10,
+								0
+							],
+							"uuid": "8256847b-2058-425e-a10b-5b9ae98fa157",
+							"export": true,
+							"children": [
+								"c86c1ff9-d7da-4a1d-83bb-c3b3352d0a5d"
+							]
+						},
+						{
+							"name": "leftArm",
+							"origin": [
+								4,
+								8.5,
+								0
+							],
+							"uuid": "11830910-ae1a-4698-bbe6-b0f1f92050fe",
+							"export": true,
+							"children": [
+								"a57e19a6-ee18-42b6-ba42-5c908d5f6a55"
+							]
+						},
+						{
+							"name": "rightArm",
+							"origin": [
+								-4,
+								8.5,
+								0
+							],
+							"uuid": "f037db74-e78f-416f-9688-3e3192217eb7",
+							"export": true,
+							"children": [
+								"f3155a68-7e86-40ed-9eee-70324e00d723"
+							]
+						}
+					]
+				},
+				{
+					"name": "leftLeg",
+					"origin": [
+						0,
+						0,
+						0
+					],
+					"uuid": "4ab72e80-ad1f-4a2c-87f4-ac1e4d889c1f",
+					"export": true,
+					"children": [
+						"219379d4-323d-45d6-8e64-8fa51883c0be"
+					]
+				},
+				{
+					"name": "rightLeg",
+					"origin": [
+						0,
+						0,
+						0
+					],
+					"uuid": "35802ba7-0911-46cb-95c9-eaade5fa7f35",
+					"export": true,
+					"children": [
+						"92834716-1a1c-4036-840d-c6624056b7b0"
+					]
+				}
+			]
+		}
+	],
+	"textures": [
+		{
+			"path": "./resource_packs/tikimod_rp/textures/entity/tiki_host.png",
+			"name": "tiki_host.png",
+			"folder": "",
+			"namespace": "",
+			"id": "0",
+			"group": "",
+			"width": 64,
+			"height": 64,
+			"uv_width": 64,
+			"uv_height": 64,
+			"particle": true,
+			"use_as_default": true,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"visible": true,
+			"internal": false,
+			"saved": true,
+			"uuid": "7053ed50-878d-4e4b-9abd-efc3b8ffe62c",
+			"relative_path": "./resource_packs/tikimod_rp/textures/entity/tiki_host.png"
+		}
+	]
+}

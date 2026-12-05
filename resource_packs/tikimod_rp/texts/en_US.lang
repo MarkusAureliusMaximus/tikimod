@@ -1,0 +1,58 @@
+## TikiMod resource pack strings (1.4.47 — discovery, ledger, quests)
+entity.tikimod:tiki_host.name=Tiki Host
+item.spawn_egg.entity.tikimod:tiki_host.name=Spawn Tiki Host
+entity.tikimod:tiki_chief.name=Tiki Chief
+item.spawn_egg.entity.tikimod:tiki_chief.name=Spawn Tiki Chief
+entity.tikimod:tiki_warrior.name=Tiki Warrior
+item.spawn_egg.entity.tikimod:tiki_warrior.name=Spawn Tiki Warrior
+entity.tikimod:tiki_guard.name=Tiki Guard
+item.spawn_egg.entity.tikimod:tiki_guard.name=Spawn Tiki Guard
+entity.tikimod:tiki_villager.name=Tiki Villager
+item.spawn_egg.entity.tikimod:tiki_villager.name=Spawn Tiki Villager
+entity.tikimod:tiki_gatherer.name=Tiki Gatherer
+item.spawn_egg.entity.tikimod:tiki_gatherer.name=Spawn Tiki Gatherer
+entity.tikimod:tiki_shaman.name=Tiki Shaman
+item.spawn_egg.entity.tikimod:tiki_shaman.name=Spawn Tiki Shaman
+entity.tikimod:tiki_scout.name=Tiki Scout
+item.spawn_egg.entity.tikimod:tiki_scout.name=Spawn Tiki Scout
+entity.tikimod:tiki_boss.name=Giant Tiki Boss
+item.spawn_egg.entity.tikimod:tiki_boss.name=Spawn Giant Tiki Boss
+item.tikimod:tiki_mask=Tiki Mask
+item.tikimod:tiki_mask.name=Tiki Mask
+item.tikimod:grove_idol=Grove Idol
+item.tikimod:grove_idol.name=Grove Idol
+item.tikimod:canopy_fruit=Canopy Fruit
+item.tikimod:canopy_fruit.name=Canopy Fruit
+tile.tikimod:tiki_torch.name=Tiki Torch
+tile.tikimod:tiki_torch=Tiki Torch
+item.tikimod:grove_spear=Grove Spear
+item.tikimod:grove_spear.name=Grove Spear
+item.tikimod:canopy_satchel=Canopy Satchel
+item.tikimod:canopy_satchel.name=Canopy Satchel
+item.tikimod:vine_whip=Vine Whip
+item.tikimod:vine_whip.name=Vine Whip
+item.tikimod:grove_blueprint=Grove Blueprint
+item.tikimod:grove_blueprint.name=Grove Blueprint
+item.tikimod:bark_greaves=Bark Greaves
+item.tikimod:bark_greaves.name=Bark Greaves
+item.tikimod:root_sandals=Root Sandals
+item.tikimod:root_sandals.name=Root Sandals
+item.tikimod:grove_drum=Grove Drum
+item.tikimod:grove_drum.name=Grove Drum
+item.tikimod:incense_cone=Incense Cone
+item.tikimod:incense_cone.name=Incense Cone
+item.tikimod:reed_blowgun=Reed Blowgun
+item.tikimod:reed_blowgun.name=Reed Blowgun
+item.tikimod:grove_dart=Grove Dart
+item.tikimod:grove_dart.name=Grove Dart
+pack.name=Tiki Mod Resources
+pack.description=Visuals for TikiMod 1.4.47 (discovery, ledger, quests; 1.4.42 zip frozen)
+entity.tikimod:path_marker.name=
+
+tile.tikimod:tiki_wood.name=Carved Tiki Wood
+tile.tikimod:tiki_wood=Carved Tiki Wood
+
+entity.tikimod:tiki_miner.name=Tiki Miner
+item.spawn_egg.entity.tikimod:tiki_miner.name=Spawn Tiki Miner
+
+# Feed two adult Tikis canopy fruit to encourage babies

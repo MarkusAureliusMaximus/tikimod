@@ -1,0 +1,65 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Tiki Mod Behaviors",
+    "description": "TikiMod BP 1.4.47 \u2014 discovery, ledger, and quests (1.4.42 zip frozen).",
+    "uuid": "60644886-93b6-4ef7-ab69-50b011670270",
+    "version": [
+      1,
+      4,
+      47
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a10e8777-91d7-4a48-8c86-ba6b7be81334",
+      "version": [
+        1,
+        4,
+        47
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "23dc10b2-6d6d-4211-ab16-add8ea38c6ee",
+      "version": [
+        1,
+        4,
+        47
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "cc5a9017-1dc6-4ef2-9d9c-d77d07a6b9e7",
+      "version": [
+        1,
+        4,
+        47
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.9.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "TikiMod team"
+    ],
+    "product_type": "addon",
+    "generated_with": {
+      "tikimod": [
+        "1.4.47"
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "tikimod:canopy_satchel",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/attachables/canopy_satchel"
+      },
+      "geometry": {
+        "default": "geometry.canopy_satchel"
+      },
+      "render_controllers": [
+        "controller.render.tiki_attachable"
+      ],
+      "item": {
+        "tikimod:canopy_satchel": "!query.is_in_ui"
+      },
+      "scripts": {}
+    }
+  }
+}

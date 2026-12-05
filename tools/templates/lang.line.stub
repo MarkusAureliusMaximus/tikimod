@@ -1,0 +1,5 @@
+// Lang fragment for resource_packs/.../texts/en_US.lang
+// Kind: {{KIND}}  ID: {{ID}}
+entity.{{ID}}.name={{DISPLAY_NAME}}
+item.{{ID}}.name={{DISPLAY_NAME}}
+tile.{{ID}}.name={{DISPLAY_NAME}}

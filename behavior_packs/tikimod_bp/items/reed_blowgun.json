@@ -1,0 +1,57 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "tikimod:reed_blowgun",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:icon": {
+        "textures": {
+          "default": "reed_blowgun"
+        }
+      },
+      "minecraft:display_name": {
+        "value": "item.tikimod:reed_blowgun.name"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:use_animation": "spear",
+      "minecraft:use_modifiers": {
+        "use_duration": 72000,
+        "movement_modifier": 0.35
+      },
+      "minecraft:shooter": {
+        "ammunition": [
+          {
+            "item": "tikimod:grove_dart",
+            "search_inventory": true,
+            "use_offhand": true,
+            "use_in_creative": true
+          }
+        ],
+        "max_draw_duration": 0.45,
+        "scale_power_by_draw_duration": false,
+        "charge_on_draw": false
+      },
+      "minecraft:durability": {
+        "max_durability": 160,
+        "damage_chance": {
+          "min": 50,
+          "max": 100
+        }
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": ["minecraft:bamboo"],
+            "repair_amount": "40"
+          }
+        ]
+      },
+      "minecraft:can_destroy_in_creative": false
+    }
+  }
+}

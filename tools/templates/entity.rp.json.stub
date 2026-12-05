@@ -1,0 +1,22 @@
+{
+  "format_version": "{{FORMAT_VERSION}}",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "{{ID}}",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/{{NAME}}"
+      },
+      "geometry": {
+        "default": "geometry.{{NAME}}"
+      },
+      "render_controllers": ["controller.render.default"],
+      "spawn_egg": {
+        "base_color": "#C4A35A",
+        "overlay_color": "#3D2B1F"
+      }
+    }
+  }
+}

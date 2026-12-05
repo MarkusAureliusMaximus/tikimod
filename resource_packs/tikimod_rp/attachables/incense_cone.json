@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "tikimod:incense_cone",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/attachables/incense_cone"
+      },
+      "geometry": {
+        "default": "geometry.incense_cone"
+      },
+      "render_controllers": [
+        "controller.render.tiki_attachable"
+      ],
+      "item": {
+        "tikimod:incense_cone": "!query.is_in_ui"
+      },
+      "scripts": {}
+    }
+  }
+}

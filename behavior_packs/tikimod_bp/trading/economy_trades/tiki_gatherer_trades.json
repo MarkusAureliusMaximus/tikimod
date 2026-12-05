@@ -1,0 +1,78 @@
+{
+  "tiers": [
+    {
+      "groups": [
+        {
+          "num_to_select": -1,
+          "trades": [
+            {
+              "max_uses": 16,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 1 }],
+              "gives": [{ "item": "tikimod:canopy_fruit", "quantity": 8 }]
+            },
+            {
+              "max_uses": 12,
+              "wants": [{ "item": "tikimod:canopy_fruit", "quantity": 6 }],
+              "gives": [{ "item": "minecraft:emerald", "quantity": 2 }]
+            },
+            {
+              "max_uses": 3,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 10 }],
+              "gives": [{ "item": "tikimod:canopy_satchel", "quantity": 1 }]
+            },
+            {
+              "max_uses": 14,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 1 }],
+              "gives": [{ "item": "minecraft:jungle_sapling", "quantity": 4 }]
+            },
+            {
+              "max_uses": 12,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 1 }],
+              "gives": [{ "item": "minecraft:bamboo", "quantity": 12 }]
+            },
+            {
+              "max_uses": 12,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 1 }],
+              "gives": [{ "item": "minecraft:vine", "quantity": 8 }]
+            },
+            {
+              "max_uses": 10,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 2 }],
+              "gives": [{ "item": "minecraft:cocoa_beans", "quantity": 8 }]
+            },
+            {
+              "max_uses": 10,
+              "wants": [{ "item": "minecraft:sweet_berries", "quantity": 6 }],
+              "gives": [{ "item": "tikimod:canopy_fruit", "quantity": 3 }]
+            },
+            {
+              "max_uses": 12,
+              "wants": [{ "item": "minecraft:jungle_log", "quantity": 4 }],
+              "gives": [{ "item": "tikimod:canopy_fruit", "quantity": 4 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:bone_meal", "quantity": 2 }],
+              "gives": [{ "item": "tikimod:canopy_fruit", "quantity": 3 }]
+            },
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "tikimod:canopy_fruit", "quantity": 14 }],
+              "gives": [{ "item": "tikimod:grove_idol", "quantity": 1 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 3 }],
+              "gives": [{ "item": "minecraft:melon", "quantity": 2 }]
+            },
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 8 }],
+              "gives": [{ "item": "tikimod:grove_drum", "quantity": 1 }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

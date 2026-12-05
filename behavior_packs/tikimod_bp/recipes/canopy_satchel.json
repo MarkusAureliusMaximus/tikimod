@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tikimod:canopy_satchel"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "L L",
+      "LFL",
+      "LLL"
+    ],
+    "key": {
+      "L": {
+        "item": "minecraft:leather"
+      },
+      "F": {
+        "item": "tikimod:canopy_fruit"
+      }
+    },
+    "result": {
+      "item": "tikimod:canopy_satchel",
+      "count": 1
+    }
+  }
+}

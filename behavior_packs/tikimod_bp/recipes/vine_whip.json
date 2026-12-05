@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tikimod:vine_whip"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      " VV",
+      " SV",
+      "S  "
+    ],
+    "key": {
+      "V": {
+        "item": "minecraft:vine"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "tikimod:vine_whip",
+      "count": 1
+    }
+  }
+}

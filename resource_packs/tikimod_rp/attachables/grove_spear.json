@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "tikimod:grove_spear",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/attachables/grove_spear"
+      },
+      "geometry": {
+        "default": "geometry.grove_spear"
+      },
+      "render_controllers": [
+        "controller.render.tiki_attachable"
+      ],
+      "item": {
+        "tikimod:grove_spear": "!query.is_in_ui"
+      },
+      "scripts": {}
+    }
+  }
+}

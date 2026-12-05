@@ -1,0 +1,18 @@
+{
+  "format_version": "{{FORMAT_VERSION}}",
+  "minecraft:item": {
+    "description": {
+      "identifier": "{{ID}}",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": {{STACK_SIZE}},
+      "minecraft:icon": "{{NAME}}",
+      "minecraft:display_name": {
+        "value": "item.{{ID}}.name"
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "tiers": [
+    {
+      "groups": [
+        {
+          "num_to_select": -1,
+          "trades": [
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 8 }],
+              "gives": [{ "item": "tikimod:grove_spear", "quantity": 1 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 5 }],
+              "gives": [{ "item": "minecraft:iron_sword", "quantity": 1 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 3 }],
+              "gives": [{ "item": "minecraft:shield", "quantity": 1 }]
+            },
+            {
+              "max_uses": 10,
+              "wants": [{ "item": "minecraft:rotten_flesh", "quantity": 12 }],
+              "gives": [{ "item": "minecraft:emerald", "quantity": 2 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:bone", "quantity": 10 }],
+              "gives": [{ "item": "minecraft:emerald", "quantity": 2 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "tikimod:canopy_fruit", "quantity": 4 }],
+              "gives": [{ "item": "minecraft:arrow", "quantity": 16 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "tikimod:canopy_fruit", "quantity": 4 }],
+              "gives": [{ "item": "tikimod:grove_dart", "quantity": 8 }]
+            },
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 6 }],
+              "gives": [{ "item": "minecraft:iron_chestplate", "quantity": 1 }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

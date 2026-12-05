@@ -1,0 +1,372 @@
+{
+	"meta": {
+		"format_version": "4.10",
+		"model_format": "bedrock",
+		"box_uv": true
+	},
+	"name": "Tiki Boss",
+	"model_identifier": "geometry.tiki_boss",
+	"visible_box": [
+		8.0,
+		9.0,
+		4.5
+	],
+	"variable_placeholders": "",
+	"variable_placeholder_buttons": [],
+	"bedrock_animation_mode": "entity",
+	"resolution": {
+		"width": 64,
+		"height": 64
+	},
+	"elements": [
+		{
+			"name": "body",
+			"from": [
+				-16,
+				32,
+				-10
+			],
+			"to": [
+				16,
+				72,
+				10
+			],
+			"autouv": 0,
+			"color": 3,
+			"origin": [
+				0,
+				48,
+				0
+			],
+			"uv_offset": [
+				0,
+				16
+			],
+			"uuid": "3e40eb17-afcc-43ca-b385-6bd64ccafd2c"
+		},
+		{
+			"name": "head",
+			"from": [
+				-14,
+				72,
+				-14
+			],
+			"to": [
+				14,
+				100,
+				14
+			],
+			"autouv": 0,
+			"color": 4,
+			"origin": [
+				0,
+				72,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "65248271-8250-423f-a824-ea16e620a7d1"
+		},
+		{
+			"name": "head",
+			"from": [
+				-4,
+				100,
+				-6
+			],
+			"to": [
+				-1,
+				112,
+				-3
+			],
+			"autouv": 0,
+			"color": 4,
+			"origin": [
+				0,
+				72,
+				0
+			],
+			"uv_offset": [
+				48,
+				0
+			],
+			"uuid": "38ad4228-868b-4af8-a50e-86e71665615b"
+		},
+		{
+			"name": "head",
+			"from": [
+				1,
+				100,
+				-6
+			],
+			"to": [
+				4,
+				112,
+				-3
+			],
+			"autouv": 0,
+			"color": 4,
+			"origin": [
+				0,
+				72,
+				0
+			],
+			"uv_offset": [
+				48,
+				0
+			],
+			"uuid": "50bc530c-9173-4618-9365-25d894497d1c"
+		},
+		{
+			"name": "head",
+			"from": [
+				-1.5,
+				102,
+				-4
+			],
+			"to": [
+				1.5,
+				116,
+				-1
+			],
+			"autouv": 0,
+			"color": 4,
+			"origin": [
+				0,
+				72,
+				0
+			],
+			"uv_offset": [
+				56,
+				0
+			],
+			"uuid": "1ee7f170-69b7-4ab9-bf20-a43ea6041480"
+		},
+		{
+			"name": "leftArm",
+			"from": [
+				16,
+				20,
+				-7
+			],
+			"to": [
+				28,
+				68,
+				7
+			],
+			"autouv": 0,
+			"color": 7,
+			"origin": [
+				20,
+				68,
+				0
+			],
+			"uv_offset": [
+				40,
+				16
+			],
+			"uuid": "cbea24f9-954a-4f1d-828f-90ca0bf7b452"
+		},
+		{
+			"name": "rightArm",
+			"from": [
+				-28,
+				20,
+				-7
+			],
+			"to": [
+				-16,
+				68,
+				7
+			],
+			"autouv": 0,
+			"color": 0,
+			"origin": [
+				-20,
+				68,
+				0
+			],
+			"uv_offset": [
+				40,
+				16
+			],
+			"uuid": "86202a72-308c-4236-a40a-070490dcc75a"
+		},
+		{
+			"name": "leftLeg",
+			"from": [
+				1,
+				0,
+				-7
+			],
+			"to": [
+				15,
+				32,
+				7
+			],
+			"autouv": 0,
+			"color": 3,
+			"origin": [
+				8,
+				32,
+				0
+			],
+			"uv_offset": [
+				16,
+				40
+			],
+			"uuid": "ffadcb79-99f3-44ed-8b15-aa51efd875c5"
+		},
+		{
+			"name": "rightLeg",
+			"from": [
+				-15,
+				0,
+				-7
+			],
+			"to": [
+				-1,
+				32,
+				7
+			],
+			"autouv": 0,
+			"color": 5,
+			"origin": [
+				-8,
+				32,
+				0
+			],
+			"uv_offset": [
+				16,
+				40
+			],
+			"uuid": "330bbb91-16b5-48ef-8364-d43592abebe2"
+		}
+	],
+	"outliner": [
+		{
+			"name": "root",
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uuid": "57c77bb5-7ed6-47bf-9ceb-5b71de3a1fd1",
+			"export": true,
+			"children": [
+				{
+					"name": "body",
+					"origin": [
+						0,
+						48,
+						0
+					],
+					"uuid": "ab958535-3dea-4249-95fa-ba6d3b559bbe",
+					"export": true,
+					"children": [
+						"3e40eb17-afcc-43ca-b385-6bd64ccafd2c",
+						{
+							"name": "head",
+							"origin": [
+								0,
+								72,
+								0
+							],
+							"uuid": "a6f227cc-6e25-4b75-80ba-e20dbd50f21e",
+							"export": true,
+							"children": [
+								"65248271-8250-423f-a824-ea16e620a7d1",
+								"38ad4228-868b-4af8-a50e-86e71665615b",
+								"50bc530c-9173-4618-9365-25d894497d1c",
+								"1ee7f170-69b7-4ab9-bf20-a43ea6041480"
+							]
+						},
+						{
+							"name": "leftArm",
+							"origin": [
+								20,
+								68,
+								0
+							],
+							"uuid": "769baa73-c10a-479a-88d4-ac3047e3c523",
+							"export": true,
+							"children": [
+								"cbea24f9-954a-4f1d-828f-90ca0bf7b452"
+							]
+						},
+						{
+							"name": "rightArm",
+							"origin": [
+								-20,
+								68,
+								0
+							],
+							"uuid": "6acf7c47-87b7-4708-a02f-44e6baaa98d1",
+							"export": true,
+							"children": [
+								"86202a72-308c-4236-a40a-070490dcc75a"
+							]
+						}
+					]
+				},
+				{
+					"name": "leftLeg",
+					"origin": [
+						8,
+						32,
+						0
+					],
+					"uuid": "1b84757f-0367-4de8-a034-332f0c983a16",
+					"export": true,
+					"children": [
+						"ffadcb79-99f3-44ed-8b15-aa51efd875c5"
+					]
+				},
+				{
+					"name": "rightLeg",
+					"origin": [
+						-8,
+						32,
+						0
+					],
+					"uuid": "679e76e8-3597-4f77-9c3d-c8f766eef883",
+					"export": true,
+					"children": [
+						"330bbb91-16b5-48ef-8364-d43592abebe2"
+					]
+				}
+			]
+		}
+	],
+	"textures": [
+		{
+			"path": "./resource_packs/tikimod_rp/textures/entity/tiki_boss.png",
+			"name": "tiki_boss.png",
+			"folder": "",
+			"namespace": "",
+			"id": "0",
+			"group": "",
+			"width": 64,
+			"height": 64,
+			"uv_width": 64,
+			"uv_height": 64,
+			"particle": true,
+			"use_as_default": true,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"visible": true,
+			"internal": false,
+			"saved": true,
+			"uuid": "5e83b3a9-6dc6-441d-946c-9c0e9c283efa",
+			"relative_path": "./resource_packs/tikimod_rp/textures/entity/tiki_boss.png"
+		}
+	]
+}

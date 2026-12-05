@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "tikimod:path_marker",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/tiki_host"
+      },
+      "geometry": {
+        "default": "geometry.path_marker"
+      },
+      "render_controllers": ["controller.render.tiki_npc"],
+      "spawn_egg": {
+        "base_color": "#000000",
+        "overlay_color": "#000000"
+      }
+    }
+  }
+}

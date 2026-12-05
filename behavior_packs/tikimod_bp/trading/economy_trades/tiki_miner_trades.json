@@ -1,0 +1,73 @@
+{
+  "tiers": [
+    {
+      "groups": [
+        {
+          "num_to_select": -1,
+          "trades": [
+            {
+              "max_uses": 12,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 1 }],
+              "gives": [{ "item": "minecraft:cobblestone", "quantity": 20 }]
+            },
+            {
+              "max_uses": 10,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 2 }],
+              "gives": [{ "item": "minecraft:coal", "quantity": 10 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 4 }],
+              "gives": [{ "item": "minecraft:iron_ingot", "quantity": 3 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 6 }],
+              "gives": [{ "item": "minecraft:copper_ingot", "quantity": 4 }]
+            },
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 10 }],
+              "gives": [{ "item": "minecraft:gold_ingot", "quantity": 2 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:raw_iron", "quantity": 5 }],
+              "gives": [{ "item": "minecraft:emerald", "quantity": 3 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "minecraft:raw_gold", "quantity": 4 }],
+              "gives": [{ "item": "minecraft:emerald", "quantity": 4 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "tikimod:canopy_fruit", "quantity": 5 }],
+              "gives": [{ "item": "minecraft:iron_pickaxe", "quantity": 1 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 3 }],
+              "gives": [{ "item": "minecraft:torch", "quantity": 24 }]
+            },
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 8 }],
+              "gives": [{ "item": "minecraft:deepslate", "quantity": 16 }]
+            },
+            {
+              "max_uses": 3,
+              "wants": [{ "item": "minecraft:diamond", "quantity": 1 }],
+              "gives": [{ "item": "tikimod:grove_idol", "quantity": 1 }]
+            },
+            {
+              "max_uses": 5,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 12 }],
+              "gives": [{ "item": "minecraft:diamond", "quantity": 1 }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

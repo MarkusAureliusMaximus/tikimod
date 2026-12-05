@@ -1,0 +1,18 @@
+node_modules/
+*.log
+.DS_Store
+dist/
+tmp/
+*.mcaddon
+*.mcadd
+*.mcpack
+__pycache__/
+*.pyc
+tools/out/
+# Bedrock Dedicated Server local install (binaries + runtime — do not commit)
+/bds/
+/BDS/
+/tools/bds/
+# Local-only settings
+.env
+config.local.*

@@ -1,0 +1,76 @@
+{
+  "roles": [
+    {
+      "label": "Host",
+      "stem": "tiki_host",
+      "bbmodel": "./working/blockbench/tiki_host.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_host.png"
+    },
+    {
+      "label": "Host Moss",
+      "stem": "tiki_host_moss",
+      "bbmodel": "./working/blockbench/tiki_host_moss.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_host_moss.png"
+    },
+    {
+      "label": "Host Ember",
+      "stem": "tiki_host_ember",
+      "bbmodel": "./working/blockbench/tiki_host_ember.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_host_ember.png"
+    },
+    {
+      "label": "Chief",
+      "stem": "tiki_chief",
+      "bbmodel": "./working/blockbench/tiki_chief.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_chief.png"
+    },
+    {
+      "label": "Warrior",
+      "stem": "tiki_warrior",
+      "bbmodel": "./working/blockbench/tiki_warrior.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_warrior.png"
+    },
+    {
+      "label": "Guard",
+      "stem": "tiki_guard",
+      "bbmodel": "./working/blockbench/tiki_guard.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_guard.png"
+    },
+    {
+      "label": "Villager",
+      "stem": "tiki_villager",
+      "bbmodel": "./working/blockbench/tiki_villager.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_villager.png"
+    },
+    {
+      "label": "Gatherer",
+      "stem": "tiki_gatherer",
+      "bbmodel": "./working/blockbench/tiki_gatherer.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_gatherer.png"
+    },
+    {
+      "label": "Shaman",
+      "stem": "tiki_shaman",
+      "bbmodel": "./working/blockbench/tiki_shaman.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_shaman.png"
+    },
+    {
+      "label": "Scout",
+      "stem": "tiki_scout",
+      "bbmodel": "./working/blockbench/tiki_scout.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_scout.png"
+    },
+    {
+      "label": "Miner",
+      "stem": "tiki_miner",
+      "bbmodel": "./working/blockbench/tiki_miner.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_miner.png"
+    },
+    {
+      "label": "Boss",
+      "stem": "tiki_boss",
+      "bbmodel": "./working/blockbench/tiki_boss.bbmodel",
+      "texture": "./resource_packs/tikimod_rp/textures/entity/tiki_boss.png"
+    }
+  ]
+}

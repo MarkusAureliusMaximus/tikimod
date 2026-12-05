@@ -1,0 +1,48 @@
+{
+  "tiers": [
+    {
+      "groups": [
+        {
+          "num_to_select": -1,
+          "trades": [
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 6 }],
+              "gives": [{ "item": "tikimod:vine_whip", "quantity": 1 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 4 }],
+              "gives": [{ "item": "minecraft:map", "quantity": 1 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "minecraft:compass", "quantity": 1 }],
+              "gives": [{ "item": "minecraft:emerald", "quantity": 5 }]
+            },
+            {
+              "max_uses": 10,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 2 }],
+              "gives": [{ "item": "minecraft:torch", "quantity": 12 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 3 }],
+              "gives": [{ "item": "minecraft:bread", "quantity": 6 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "tikimod:canopy_fruit", "quantity": 4 }],
+              "gives": [{ "item": "minecraft:map", "quantity": 1 }]
+            },
+            {
+              "max_uses": 5,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 5 }],
+              "gives": [{ "item": "minecraft:spyglass", "quantity": 1 }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

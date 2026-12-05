@@ -1,0 +1,1707 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "tikimod:tiki_scout",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "tikimod:act": {
+          "type": "int",
+          "range": [
+            0,
+            5
+          ],
+          "default": 0,
+          "client_sync": true
+        },
+        "tikimod:walking": {
+          "type": "int",
+          "range": [
+            0,
+            1
+          ],
+          "default": 0,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "tiki_baby": {
+        "minecraft:is_baby": {},
+        "minecraft:scale": {
+          "value": 0.55
+        },
+        "minecraft:ageable": {
+          "duration": 480,
+          "feed_items": [
+            "tikimod:canopy_fruit",
+            "minecraft:apple",
+            "minecraft:sweet_berries"
+          ],
+          "grow_up": {
+            "event": "minecraft:ageable_grow_up",
+            "target": "self"
+          }
+        }
+      },
+      "tiki_adult": {
+        "minecraft:scale": {
+          "value": 1.0
+        }
+      },
+      "follow_slot_0": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_0"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_1": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_1"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_2": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_2"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_3": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_3"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_4": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_4"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_5": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_5"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_6": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_6"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_7": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_7"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_8": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_8"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_9": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_9"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_10": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_10"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_11": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_11"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_12": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_12"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_13": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_13"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_14": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_14"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_15": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_15"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_16": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_16"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_17": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_17"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_18": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_18"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_19": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_19"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_20": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_20"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_21": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_21"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_22": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_22"
+              }
+            ]
+          }
+        }
+      },
+      "follow_slot_23": {
+        "minecraft:behavior.follow_mob": {
+          "priority": 5,
+          "speed_multiplier": 1.14,
+          "stop_distance": 1.65,
+          "search_range": 128,
+          "preferred_actor_type": "tikimod:path_marker",
+          "use_home_position_restriction": false,
+          "filters": {
+            "all_of": [
+              {
+                "test": "is_family",
+                "subject": "other",
+                "value": "marker_slot_23"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "tiki",
+          "mob",
+          "npc",
+          "tiki_scout"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.5,
+        "height": 1.0
+      },
+      "minecraft:health": {
+        "value": 22,
+        "max": 22
+      },
+      "minecraft:hurt_on_condition": {
+        "damage_conditions": [
+          {
+            "filters": {
+              "test": "in_lava",
+              "subject": "self",
+              "operator": "==",
+              "value": true
+            },
+            "cause": "lava",
+            "damage_per_tick": 4
+          }
+        ]
+      },
+      "minecraft:movement": {
+        "value": 0.3
+      },
+      "minecraft:navigation.walk": {
+        "can_walk": true,
+        "can_pass_doors": true,
+        "can_open_doors": true,
+        "can_breach": false,
+        "can_jump": true,
+        "can_path_over_water": true,
+        "avoid_water": true,
+        "avoid_damage_blocks": true,
+        "can_path_from_air": true,
+        "using_door_annotation": true,
+        "is_amphibious": true,
+        "blocks_to_avoid": [
+          "minecraft:fire",
+          "minecraft:soul_fire",
+          "minecraft:lava",
+          "minecraft:campfire",
+          "minecraft:soul_campfire",
+          "minecraft:magma",
+          "minecraft:cactus"
+        ]
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:can_climb": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:nameable": {},
+      "minecraft:home": {
+        "restriction_type": "random_movement",
+        "restriction_radius": 128
+      },
+      "minecraft:economy_trade_table": {
+        "display_name": "entity.tikimod:tiki_scout.name",
+        "use_legacy_price_formula": true,
+        "new_screen": true,
+        "table": "trading/economy_trades/tiki_scout_trades.json"
+      },
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:behavior.panic": {
+        "priority": 1,
+        "speed_multiplier": 1.45,
+        "damage_sources": [
+          "fire",
+          "fire_tick",
+          "campfire",
+          "soul_campfire",
+          "lava",
+          "magma",
+          "lightning",
+          "freezing"
+        ]
+      },
+      "minecraft:behavior.avoid_mob_type": {
+        "priority": 4,
+        "entity_types": [
+          {
+            "filters": {
+              "any_of": [
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "monster"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "zombie"
+                },
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "value": "illager"
+                }
+              ]
+            },
+            "max_dist": 14.0,
+            "walk_speed_multiplier": 1.4,
+            "sprint_speed_multiplier": 1.5999999999999999
+          }
+        ],
+        "probability_per_strength": 1.0
+      },
+      "minecraft:behavior.trade_with_player": {
+        "priority": 8,
+        "filters": {
+          "all_of": [
+            {
+              "all_of": [
+                {
+                  "test": "in_water",
+                  "value": false
+                }
+              ]
+            },
+            {
+              "any_of": [
+                {
+                  "test": "on_ground",
+                  "value": true
+                },
+                {
+                  "test": "is_sleeping",
+                  "value": true
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "minecraft:behavior.open_door": {
+        "priority": 6,
+        "close_door_after": true
+      },
+      "minecraft:behavior.pickup_items": {
+        "priority": 7,
+        "max_dist": 4,
+        "goal_radius": 1.5,
+        "speed_multiplier": 0.7,
+        "pickup_based_on_chance": false,
+        "can_pickup_any_item": true,
+        "can_pickup_to_hand_or_equipment": "any",
+        "cooldown_after_being_attacked": 20
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 9,
+        "look_distance": 24.0,
+        "probability": 0.08,
+        "look_time": {
+          "min": 2,
+          "max": 5
+        }
+      },
+      "minecraft:behavior.look_at_entity": {
+        "priority": 10,
+        "look_distance": 8.0,
+        "angle_of_view_horizontal": 50,
+        "probability": 0.06,
+        "filters": {
+          "all_of": [
+            {
+              "test": "is_family",
+              "subject": "other",
+              "value": "tiki"
+            }
+          ]
+        }
+      },
+      "minecraft:behavior.trade_interest": {
+        "priority": 11,
+        "carried_item_switch_time": 2,
+        "cooldown": 2,
+        "interest_time": 45,
+        "within_radius": 6,
+        "remove_item_time": 1
+      },
+      "minecraft:behavior.look_at_trading_player": {
+        "priority": 12,
+        "look_time": {
+          "min": 1,
+          "max": 2
+        }
+      },
+      "minecraft:behavior.move_towards_home_restriction": {
+        "priority": 13,
+        "speed_multiplier": 1.0
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 14
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 15,
+        "speed_multiplier": 0.55,
+        "xz_dist": 8,
+        "y_dist": 3,
+        "interval": 100
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.1
+      },
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0
+      },
+      "minecraft:variant": {
+        "value": 0
+      },
+      "minecraft:inventory": {
+        "container_type": "inventory",
+        "inventory_size": 8,
+        "private": true
+      },
+      "minecraft:attack": {
+        "damage": 2
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 2,
+        "alert_same_type": false,
+        "entity_types": [
+          {
+            "filters": {
+              "all_of": [
+                {
+                  "test": "is_family",
+                  "subject": "other",
+                  "operator": "!=",
+                  "value": "tiki"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "minecraft:behavior.melee_attack": {
+        "priority": 3,
+        "speed_multiplier": 1.05,
+        "track_target": true
+      },
+      "minecraft:follow_range": {
+        "value": 96,
+        "max": 128
+      },
+      "minecraft:behavior.follow_mob": {
+        "priority": 5,
+        "speed_multiplier": 1.12,
+        "stop_distance": 1.65,
+        "search_range": 24,
+        "preferred_actor_type": "tikimod:path_marker",
+        "use_home_position_restriction": false,
+        "filters": {
+          "all_of": [
+            {
+              "test": "is_family",
+              "subject": "other",
+              "value": "marker_scout"
+            }
+          ]
+        }
+      },
+      "minecraft:preferred_path": {
+        "max_fall_blocks": 2,
+        "jump_cost": 5,
+        "default_block_cost": 1.5,
+        "preferred_path_blocks": [
+          {
+            "cost": 0,
+            "blocks": [
+              "minecraft:dirt_path",
+              "minecraft:grass_path",
+              "minecraft:ladder"
+            ]
+          },
+          {
+            "cost": 1,
+            "blocks": [
+              "minecraft:cobblestone",
+              "minecraft:stone_bricks",
+              "minecraft:mossy_cobblestone",
+              "minecraft:jungle_planks",
+              "minecraft:oak_planks",
+              "minecraft:stone"
+            ]
+          },
+          {
+            "cost": 50,
+            "blocks": [
+              "minecraft:campfire",
+              "minecraft:soul_campfire",
+              "minecraft:magma",
+              "minecraft:cactus"
+            ]
+          }
+        ]
+      },
+      "minecraft:persistent": {},
+      "minecraft:annotation.open_door": {}
+    },
+    "events": {
+      "minecraft:entity_born": {
+        "add": {
+          "component_groups": [
+            "tiki_baby"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "tiki_adult"
+          ]
+        }
+      },
+      "minecraft:ageable_grow_up": {
+        "remove": {
+          "component_groups": [
+            "tiki_baby"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "tiki_adult"
+          ]
+        }
+      },
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "tiki_adult"
+          ]
+        }
+      },
+      "tikimod:follow_slot_0": {
+        "add": {
+          "component_groups": [
+            "follow_slot_0"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_1": {
+        "add": {
+          "component_groups": [
+            "follow_slot_1"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_2": {
+        "add": {
+          "component_groups": [
+            "follow_slot_2"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_3": {
+        "add": {
+          "component_groups": [
+            "follow_slot_3"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_4": {
+        "add": {
+          "component_groups": [
+            "follow_slot_4"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_5": {
+        "add": {
+          "component_groups": [
+            "follow_slot_5"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_6": {
+        "add": {
+          "component_groups": [
+            "follow_slot_6"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_7": {
+        "add": {
+          "component_groups": [
+            "follow_slot_7"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_8": {
+        "add": {
+          "component_groups": [
+            "follow_slot_8"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_9": {
+        "add": {
+          "component_groups": [
+            "follow_slot_9"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_10": {
+        "add": {
+          "component_groups": [
+            "follow_slot_10"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_11": {
+        "add": {
+          "component_groups": [
+            "follow_slot_11"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_role": {
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_12": {
+        "add": {
+          "component_groups": [
+            "follow_slot_12"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_13": {
+        "add": {
+          "component_groups": [
+            "follow_slot_13"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_14": {
+        "add": {
+          "component_groups": [
+            "follow_slot_14"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_15": {
+        "add": {
+          "component_groups": [
+            "follow_slot_15"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_16": {
+        "add": {
+          "component_groups": [
+            "follow_slot_16"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_17": {
+        "add": {
+          "component_groups": [
+            "follow_slot_17"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_18": {
+        "add": {
+          "component_groups": [
+            "follow_slot_18"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_19": {
+        "add": {
+          "component_groups": [
+            "follow_slot_19"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_20": {
+        "add": {
+          "component_groups": [
+            "follow_slot_20"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_21",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_21": {
+        "add": {
+          "component_groups": [
+            "follow_slot_21"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_22",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_22": {
+        "add": {
+          "component_groups": [
+            "follow_slot_22"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_23"
+          ]
+        }
+      },
+      "tikimod:follow_slot_23": {
+        "add": {
+          "component_groups": [
+            "follow_slot_23"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "follow_slot_0",
+            "follow_slot_1",
+            "follow_slot_2",
+            "follow_slot_3",
+            "follow_slot_4",
+            "follow_slot_5",
+            "follow_slot_6",
+            "follow_slot_7",
+            "follow_slot_8",
+            "follow_slot_9",
+            "follow_slot_10",
+            "follow_slot_11",
+            "follow_slot_12",
+            "follow_slot_13",
+            "follow_slot_14",
+            "follow_slot_15",
+            "follow_slot_16",
+            "follow_slot_17",
+            "follow_slot_18",
+            "follow_slot_19",
+            "follow_slot_20",
+            "follow_slot_21",
+            "follow_slot_22"
+          ]
+        }
+      }
+    }
+  }
+}

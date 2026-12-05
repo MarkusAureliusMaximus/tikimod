@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "tikimod:tiki_guard",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/tiki_guard"
+      },
+      "geometry": {
+        "default": "geometry.tiki_body"
+      },
+      "render_controllers": [
+        "controller.render.tiki_npc"
+      ],
+      "spawn_egg": {
+        "base_color": "#2A1A12",
+        "overlay_color": "#A67C52"
+      },
+      "animations": {
+        "idle": "animation.tiki_body.idle",
+        "walk": "animation.tiki_body.walk",
+        "look_at_target": "animation.tiki_body.look_at_target",
+        "work": "animation.tiki_body.work",
+        "mine": "animation.tiki_body.mine",
+        "wave": "animation.tiki_body.wave",
+        "sleep": "animation.tiki_body.sleep",
+        "carry": "animation.tiki_body.carry",
+        "move": "controller.animation.tiki_body.move"
+      },
+      "scripts": {
+        "animate": [
+          "move"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+	"meta": {
+		"format_version": "4.10",
+		"model_format": "bedrock",
+		"box_uv": true
+	},
+	"name": "Tiki Warrior",
+	"model_identifier": "geometry.tiki_body",
+	"visible_box": [
+		2.0,
+		1.25,
+		0.6
+	],
+	"variable_placeholders": "",
+	"variable_placeholder_buttons": [],
+	"bedrock_animation_mode": "entity",
+	"resolution": {
+		"width": 64,
+		"height": 64
+	},
+	"elements": [
+		{
+			"name": "body",
+			"from": [
+				-3.5,
+				0,
+				-2.5
+			],
+			"to": [
+				3.5,
+				10,
+				2.5
+			],
+			"autouv": 0,
+			"color": 3,
+			"origin": [
+				0,
+				5,
+				0
+			],
+			"uv_offset": [
+				16,
+				16
+			],
+			"uuid": "d4a1442d-012f-49f7-870f-a0c20a86d1fe"
+		},
+		{
+			"name": "head",
+			"from": [
+				-4,
+				10,
+				-4
+			],
+			"to": [
+				4,
+				16,
+				4
+			],
+			"autouv": 0,
+			"color": 4,
+			"origin": [
+				0,
+				10,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "e11925a0-4527-4ee4-b328-db5c28c89389"
+		},
+		{
+			"name": "leftArm",
+			"from": [
+				3.5,
+				4,
+				-1.5
+			],
+			"to": [
+				6.0,
+				9,
+				1.5
+			],
+			"autouv": 0,
+			"color": 7,
+			"origin": [
+				4,
+				8.5,
+				0
+			],
+			"uv_offset": [
+				40,
+				16
+			],
+			"uuid": "1191559e-0eb5-4e00-beef-b5b605bfbf51"
+		},
+		{
+			"name": "rightArm",
+			"from": [
+				-6,
+				4,
+				-1.5
+			],
+			"to": [
+				-3.5,
+				9,
+				1.5
+			],
+			"autouv": 0,
+			"color": 0,
+			"origin": [
+				-4,
+				8.5,
+				0
+			],
+			"uv_offset": [
+				40,
+				32
+			],
+			"uuid": "4da60f49-be07-4be3-a68f-ae7a4dfb7557"
+		},
+		{
+			"name": "leftLeg",
+			"from": [
+				0.5,
+				0,
+				-1
+			],
+			"to": [
+				1.5,
+				0.1,
+				1
+			],
+			"autouv": 0,
+			"color": 3,
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "2b6e75a8-3897-4dd9-92f0-ad88dbdc44c6"
+		},
+		{
+			"name": "rightLeg",
+			"from": [
+				-1.5,
+				0,
+				-1
+			],
+			"to": [
+				-0.5,
+				0.1,
+				1
+			],
+			"autouv": 0,
+			"color": 5,
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uv_offset": [
+				0,
+				0
+			],
+			"uuid": "4d69343b-c3eb-429b-bdce-4d4b93967820"
+		}
+	],
+	"outliner": [
+		{
+			"name": "root",
+			"origin": [
+				0,
+				0,
+				0
+			],
+			"uuid": "485a0b81-bb6e-4015-873d-4af1acf76d00",
+			"export": true,
+			"children": [
+				{
+					"name": "body",
+					"origin": [
+						0,
+						5,
+						0
+					],
+					"uuid": "3a0fcaf6-decc-4f14-9576-f76f026441a7",
+					"export": true,
+					"children": [
+						"d4a1442d-012f-49f7-870f-a0c20a86d1fe",
+						{
+							"name": "head",
+							"origin": [
+								0,
+								10,
+								0
+							],
+							"uuid": "bf2da16d-f963-4bd3-8886-3989056627ff",
+							"export": true,
+							"children": [
+								"e11925a0-4527-4ee4-b328-db5c28c89389"
+							]
+						},
+						{
+							"name": "leftArm",
+							"origin": [
+								4,
+								8.5,
+								0
+							],
+							"uuid": "6998ba0a-01a9-4aa8-a90d-d5dac73957eb",
+							"export": true,
+							"children": [
+								"1191559e-0eb5-4e00-beef-b5b605bfbf51"
+							]
+						},
+						{
+							"name": "rightArm",
+							"origin": [
+								-4,
+								8.5,
+								0
+							],
+							"uuid": "b3e4b348-2257-4cab-b339-774d0f0f91ce",
+							"export": true,
+							"children": [
+								"4da60f49-be07-4be3-a68f-ae7a4dfb7557"
+							]
+						}
+					]
+				},
+				{
+					"name": "leftLeg",
+					"origin": [
+						0,
+						0,
+						0
+					],
+					"uuid": "2664eeb9-548a-4956-bd5c-7217b21de201",
+					"export": true,
+					"children": [
+						"2b6e75a8-3897-4dd9-92f0-ad88dbdc44c6"
+					]
+				},
+				{
+					"name": "rightLeg",
+					"origin": [
+						0,
+						0,
+						0
+					],
+					"uuid": "46c11500-d9de-4e38-a3de-6e4cf3cd6c2c",
+					"export": true,
+					"children": [
+						"4d69343b-c3eb-429b-bdce-4d4b93967820"
+					]
+				}
+			]
+		}
+	],
+	"textures": [
+		{
+			"path": "./resource_packs/tikimod_rp/textures/entity/tiki_warrior.png",
+			"name": "tiki_warrior.png",
+			"folder": "",
+			"namespace": "",
+			"id": "0",
+			"group": "",
+			"width": 64,
+			"height": 64,
+			"uv_width": 64,
+			"uv_height": 64,
+			"particle": true,
+			"use_as_default": true,
+			"layers_enabled": false,
+			"sync_to_project": "",
+			"render_mode": "default",
+			"render_sides": "auto",
+			"frame_time": 1,
+			"frame_order_type": "loop",
+			"frame_order": "",
+			"frame_interpolate": false,
+			"visible": true,
+			"internal": false,
+			"saved": true,
+			"uuid": "9b661f6d-8a24-4416-b964-46a6dfb72652",
+			"relative_path": "./resource_packs/tikimod_rp/textures/entity/tiki_warrior.png"
+		}
+	]
+}

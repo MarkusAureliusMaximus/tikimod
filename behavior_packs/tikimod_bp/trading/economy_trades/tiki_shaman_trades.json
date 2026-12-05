@@ -1,0 +1,58 @@
+{
+  "tiers": [
+    {
+      "groups": [
+        {
+          "num_to_select": -1,
+          "trades": [
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 12 }],
+              "gives": [{ "item": "tikimod:tiki_mask", "quantity": 1 }]
+            },
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "tikimod:tiki_mask", "quantity": 1 }],
+              "gives": [{ "item": "tikimod:grove_idol", "quantity": 1 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "tikimod:grove_idol", "quantity": 1 }],
+              "gives": [{ "item": "tikimod:canopy_fruit", "quantity": 8 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 3 }],
+              "gives": [{ "item": "minecraft:glow_berries", "quantity": 8 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 4 }],
+              "gives": [{ "item": "minecraft:soul_torch", "quantity": 8 }]
+            },
+            {
+              "max_uses": 5,
+              "wants": [{ "item": "tikimod:canopy_fruit", "quantity": 6 }],
+              "gives": [{ "item": "minecraft:experience_bottle", "quantity": 2 }]
+            },
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 8 }],
+              "gives": [{ "item": "minecraft:golden_apple", "quantity": 1 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "minecraft:bone", "quantity": 8 }],
+              "gives": [{ "item": "minecraft:emerald", "quantity": 2 }]
+            },
+            {
+              "max_uses": 4,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 4 }],
+              "gives": [{ "item": "tikimod:incense_cone", "quantity": 1 }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

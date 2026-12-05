@@ -1,0 +1,25 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tikimod:root_sandals"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "V V",
+      "L L"
+    ],
+    "key": {
+      "L": {
+        "item": "minecraft:leather"
+      },
+      "V": {
+        "item": "minecraft:vine"
+      }
+    },
+    "result": {
+      "item": "tikimod:root_sandals",
+      "count": 1
+    }
+  }
+}

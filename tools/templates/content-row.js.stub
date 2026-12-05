@@ -1,0 +1,8 @@
+// Paste into scripts/content.js CONTENT map after LEAD approves a new ID.
+// Do NOT copy into packs until ALLOWED_IDS in tools/validate-packs.py is updated.
+// {{KIND}} | scripted={{SCRIPTED}}
+  ["{{ID}}"]: {
+    kind: "{{KIND}}",
+    bpPath: "{{BP_FOLDER}}/{{NAME}}.json",
+    scripted: {{SCRIPTED}},
+  },

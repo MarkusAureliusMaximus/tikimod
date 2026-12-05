@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tikimod:bark_greaves"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "L L",
+      "LVL",
+      "L L"
+    ],
+    "key": {
+      "L": {
+        "item": "minecraft:jungle_planks"
+      },
+      "V": {
+        "item": "minecraft:vine"
+      }
+    },
+    "result": {
+      "item": "tikimod:bark_greaves",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Tiki Mod Resources",
+    "description": "TikiMod RP 1.4.47 \u2014 discovery, ledger, and quests.",
+    "uuid": "cc5a9017-1dc6-4ef2-9d9c-d77d07a6b9e7",
+    "version": [
+      1,
+      4,
+      47
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "c4ddad71-acb9-4d64-bcbc-c4a00df7e6ac",
+      "version": [
+        1,
+        4,
+        47
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "TikiMod team"
+    ],
+    "product_type": "addon"
+  }
+}

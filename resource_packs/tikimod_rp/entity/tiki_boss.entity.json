@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "tikimod:tiki_boss",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/tiki_boss"
+      },
+      "geometry": {
+        "default": "geometry.tiki_boss"
+      },
+      "render_controllers": [
+        "controller.render.tiki_npc"
+      ],
+      "spawn_egg": {
+        "base_color": "#3D2314",
+        "overlay_color": "#E8A838"
+      },
+      "animations": {
+        "idle": "animation.tiki_boss.idle",
+        "walk": "animation.tiki_boss.walk",
+        "look_at_target": "animation.tiki_boss.look_at_target",
+        "attack": "animation.tiki_boss.attack",
+        "rest": "animation.tiki_boss.rest",
+        "move": "controller.animation.tiki_boss.move"
+      },
+      "scripts": {
+        "animate": [
+          "move"
+        ]
+      }
+    }
+  }
+}

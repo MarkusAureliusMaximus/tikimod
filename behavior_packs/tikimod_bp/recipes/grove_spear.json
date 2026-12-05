@@ -1,0 +1,26 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tikimod:grove_spear"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "  F",
+      " S ",
+      "S  "
+    ],
+    "key": {
+      "F": {
+        "item": "minecraft:flint"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "tikimod:grove_spear",
+      "count": 1
+    }
+  }
+}

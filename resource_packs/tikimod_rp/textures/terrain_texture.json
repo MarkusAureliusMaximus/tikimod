@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "tikimod_rp",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "tiki_torch": {
+      "textures": "textures/blocks/tiki_torch"
+    },
+    "tiki_torch_flame": {
+      "textures": "textures/blocks/tiki_torch_flame"
+    },
+    "tiki_wood": {
+      "textures": "textures/blocks/tiki_wood"
+    }
+  }
+}

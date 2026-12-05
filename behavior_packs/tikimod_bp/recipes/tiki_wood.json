@@ -1,0 +1,10 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "tikimod:tiki_wood" },
+    "tags": ["crafting_table"],
+    "pattern": ["LL", "LL"],
+    "key": { "L": { "item": "minecraft:jungle_log" } },
+    "result": { "item": "tikimod:tiki_wood", "count": 4 }
+  }
+}

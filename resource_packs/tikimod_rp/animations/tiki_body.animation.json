@@ -1,0 +1,172 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.tiki_body.idle": {
+      "loop": true,
+      "animation_length": 2.4,
+      "bones": {
+        "head": {
+          "rotation": [
+            "math.sin(query.anim_time * 50.0) * 2.0",
+            "math.sin(query.anim_time * 40.0) * 5.0",
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [0, 0, "2.0 + math.sin(query.anim_time * 80.0) * 3.0"]
+        },
+        "rightArm": {
+          "rotation": [0, 0, "-2.0 - math.sin(query.anim_time * 80.0) * 3.0"]
+        },
+        "body": {
+          "rotation": [0, "math.sin(query.anim_time * 35.0) * 1.5", 0]
+        }
+      }
+    },
+    "animation.tiki_body.walk": {
+      "loop": true,
+      "anim_time_update": "query.modified_distance_moved * 0.45",
+      "bones": {
+        "body": {
+          "rotation": [
+            "math.sin(query.anim_time * 180.0) * 2.5",
+            "math.sin(query.anim_time * 180.0) * 4.0",
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": ["math.cos(query.anim_time * 180.0 + 180.0) * 28.0", 0, 5.0]
+        },
+        "rightArm": {
+          "rotation": ["math.cos(query.anim_time * 180.0) * 28.0", 0, -5.0]
+        },
+        "head": {
+          "rotation": ["math.sin(query.anim_time * 180.0) * 3.0", 0, 0]
+        }
+      }
+    },
+    "animation.tiki_body.look_at_target": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "query.target_x_rotation * 0.65",
+            "query.target_y_rotation * 0.65",
+            0
+          ]
+        }
+      }
+    },
+    "animation.tiki_body.work": {
+      "loop": true,
+      "animation_length": 0.8,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            "-40.0 + math.sin(query.anim_time * 720.0) * 35.0",
+            10.0,
+            -15.0
+          ]
+        },
+        "leftArm": {
+          "rotation": ["-20.0 + math.sin(query.anim_time * 720.0 + 90.0) * 15.0", 0, 10.0]
+        },
+        "body": {
+          "rotation": ["math.sin(query.anim_time * 360.0) * 4.0", 0, 0]
+        },
+        "head": {
+          "rotation": [12.0, 0, 0]
+        }
+      }
+    },
+    "animation.tiki_body.mine": {
+      "loop": true,
+      "animation_length": 0.55,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            "-90.0 + math.sin(query.anim_time * 900.0) * 45.0",
+            20.0,
+            -5.0
+          ]
+        },
+        "leftArm": {
+          "rotation": [-25.0, 0, 15.0]
+        },
+        "body": {
+          "rotation": ["8.0 + math.sin(query.anim_time * 450.0) * 5.0", 0, 0]
+        },
+        "head": {
+          "rotation": [18.0, 0, 0]
+        }
+      }
+    },
+    "animation.tiki_body.wave": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "rightArm": {
+          "rotation": [
+            "-140.0",
+            "math.sin(query.anim_time * 720.0) * 25.0",
+            "-20.0 + math.sin(query.anim_time * 720.0) * 20.0"
+          ]
+        },
+        "leftArm": {
+          "rotation": [0, 0, 8.0]
+        },
+        "head": {
+          "rotation": [0, "math.sin(query.anim_time * 360.0) * 10.0", 0]
+        }
+      }
+    },
+    "animation.tiki_body.sleep": {
+      "loop": true,
+      "animation_length": 3.0,
+      "bones": {
+        "root": {
+          "rotation": [0, 0, 0],
+          "position": [0, -1.0, 0]
+        },
+        "body": {
+          "rotation": [0, 0, 90.0],
+          "position": [0, -3.5, 1.0]
+        },
+        "head": {
+          "rotation": [5.0, 0, 8.0],
+          "position": [0, 0, 0]
+        },
+        "leftArm": {
+          "rotation": [-15.0, 0, 40.0]
+        },
+        "rightArm": {
+          "rotation": [-15.0, 0, -25.0]
+        },
+        "leftLeg": {
+          "rotation": [0, 0, 10.0]
+        },
+        "rightLeg": {
+          "rotation": [0, 0, -5.0]
+        }
+      }
+    },
+    "animation.tiki_body.carry": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "leftArm": {
+          "rotation": [-70.0, 15.0, 0]
+        },
+        "rightArm": {
+          "rotation": [-70.0, -15.0, 0]
+        },
+        "head": {
+          "rotation": [5.0, 0, 0]
+        },
+        "body": {
+          "rotation": [5.0, 0, 0]
+        }
+      }
+    }
+  }
+}

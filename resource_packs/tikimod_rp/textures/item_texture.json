@@ -1,0 +1,45 @@
+{
+  "resource_pack_name": "tikimod_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "tiki_mask": {
+      "textures": "textures/items/tiki_mask"
+    },
+    "grove_idol": {
+      "textures": "textures/items/grove_idol"
+    },
+    "canopy_fruit": {
+      "textures": "textures/items/canopy_fruit"
+    },
+    "grove_spear": {
+      "textures": "textures/items/grove_spear"
+    },
+    "canopy_satchel": {
+      "textures": "textures/items/canopy_satchel"
+    },
+    "vine_whip": {
+      "textures": "textures/items/vine_whip"
+    },
+    "grove_blueprint": {
+      "textures": "textures/items/grove_blueprint"
+    },
+    "bark_greaves": {
+      "textures": "textures/items/bark_greaves"
+    },
+    "root_sandals": {
+      "textures": "textures/items/root_sandals"
+    },
+    "grove_drum": {
+      "textures": "textures/items/grove_drum"
+    },
+    "incense_cone": {
+      "textures": "textures/items/incense_cone"
+    },
+    "reed_blowgun": {
+      "textures": "textures/items/reed_blowgun"
+    },
+    "grove_dart": {
+      "textures": "textures/items/grove_dart"
+    }
+  }
+}

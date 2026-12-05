@@ -1,0 +1,43 @@
+{
+  "tiers": [
+    {
+      "groups": [
+        {
+          "num_to_select": -1,
+          "trades": [
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 4 }],
+              "gives": [{ "item": "minecraft:wooden_sword", "quantity": 1 }]
+            },
+            {
+              "max_uses": 10,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 2 }],
+              "gives": [{ "item": "minecraft:torch", "quantity": 16 }]
+            },
+            {
+              "max_uses": 8,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 3 }],
+              "gives": [{ "item": "tikimod:tiki_torch", "quantity": 4 }]
+            },
+            {
+              "max_uses": 10,
+              "wants": [{ "item": "minecraft:rotten_flesh", "quantity": 8 }],
+              "gives": [{ "item": "minecraft:emerald", "quantity": 1 }]
+            },
+            {
+              "max_uses": 6,
+              "wants": [{ "item": "tikimod:canopy_fruit", "quantity": 3 }],
+              "gives": [{ "item": "minecraft:cooked_chicken", "quantity": 4 }]
+            },
+            {
+              "max_uses": 5,
+              "wants": [{ "item": "minecraft:emerald", "quantity": 5 }],
+              "gives": [{ "item": "minecraft:leather_chestplate", "quantity": 1 }]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
