@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # Content identifiers (not dynamic-property keys like tikimod:greeted)
-# v0.7 freeze: village blueprint + advanced AI + Blockbench geo + tools
+# Kept in sync with the v1.4.47 behavior and resource packs.
 ALLOWED_IDS = {
     "tikimod:tiki_host",
     "tikimod:tiki_chief",
@@ -33,6 +33,11 @@ ALLOWED_IDS = {
     "tikimod:path_marker",  # invisible job pathfinding attractor
     "tikimod:bark_greaves",
     "tikimod:root_sandals",
+    "tikimod:grove_dart",
+    "tikimod:grove_drum",
+    "tikimod:incense_cone",
+    "tikimod:reed_blowgun",
+    "tikimod:tiki_torch_charcoal",  # charcoal recipe for tiki_torch
 }
 # Allowed non-content tikimod: strings (AI freeze memory helper, etc.)
 ALLOWED_MISC = {
@@ -89,6 +94,8 @@ ALLOWED_MISC = {
     "tikimod:boss_tier_1",
     "tikimod:boss_tier_2",
     "tikimod:boss_tier_3",
+    "tikimod:npc_mind",  # persisted NPC job/memory state
+    "tikimod:village_board",  # village request-board property
 }
 
 NPC_STEMS = (
@@ -168,6 +175,27 @@ REQUIRED = [
     "resource_packs/tikimod_rp/entity/tiki_boss.entity.json",
     "resource_packs/tikimod_rp/models/entity/tiki_boss.geo.json",
     "resource_packs/tikimod_rp/textures/entity/tiki_boss.png",
+    "behavior_packs/tikimod_bp/items/grove_dart.json",
+    "behavior_packs/tikimod_bp/items/grove_drum.json",
+    "behavior_packs/tikimod_bp/items/incense_cone.json",
+    "behavior_packs/tikimod_bp/items/reed_blowgun.json",
+    "behavior_packs/tikimod_bp/recipes/grove_dart.json",
+    "behavior_packs/tikimod_bp/recipes/grove_drum.json",
+    "behavior_packs/tikimod_bp/recipes/incense_cone.json",
+    "behavior_packs/tikimod_bp/recipes/reed_blowgun.json",
+    "behavior_packs/tikimod_bp/recipes/tiki_torch_charcoal.json",
+    "behavior_packs/tikimod_bp/entities/grove_dart.json",
+    "resource_packs/tikimod_rp/entity/grove_dart.entity.json",
+    "resource_packs/tikimod_rp/textures/items/grove_dart.png",
+    "resource_packs/tikimod_rp/textures/items/grove_drum.png",
+    "resource_packs/tikimod_rp/textures/items/incense_cone.png",
+    "resource_packs/tikimod_rp/textures/items/reed_blowgun.png",
+    "resource_packs/tikimod_rp/attachables/grove_drum.json",
+    "resource_packs/tikimod_rp/attachables/incense_cone.json",
+    "resource_packs/tikimod_rp/attachables/reed_blowgun.json",
+    "resource_packs/tikimod_rp/models/entity/grove_drum.geo.json",
+    "resource_packs/tikimod_rp/models/entity/incense_cone.geo.json",
+    "resource_packs/tikimod_rp/models/entity/reed_blowgun.geo.json",
 ]
 for stem in NPC_STEMS:
     REQUIRED.append(f"behavior_packs/tikimod_bp/entities/{stem}.json")
@@ -546,9 +574,10 @@ def main() -> int:
             if "geometry.tiki_torch" not in ttxt:
                 errs.append("tiki_torch missing geometry.tiki_torch")
 
+        # Type packages are optional editor aids; the pack checks above do not import them.
         for pkg in ("@minecraft/server", "@minecraft/server-ui"):
             if not (Path("node_modules") / pkg).exists():
-                errs.append(f"missing node_modules/{pkg}")
+                print(f"WARN optional node_modules/{pkg} not installed (npm install for editor types)")
             else:
                 print(f"npm OK {pkg}")
 
